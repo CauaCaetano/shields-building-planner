@@ -2,19 +2,18 @@
 <title>Shields building planner | One roof, four rooms</title><meta name="description" content="Put a log store, a workshop, a garden studio and a garage under one roof, drag the walls to size and send the building to Shields Garden Buildings.">
 <meta property="og:title" content="One roof, four rooms"><meta property="og:description" content="Drag the walls of your garden building and see it in 3D."><meta property="og:image" content="https://cauacaetano.github.io/shields-building-planner/previa.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.png"><link rel="preload" href="serifa.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="peca.css"><link rel="stylesheet" href="s.css"></head><body>
+<header><a href="#building" class="mk"><img src="logo.webp" alt="Shields Buildings" width="560" height="136"></a><a href="#order" class="ct">Request a quote</a></header>
 <main>
-<div id="tela"><header><img src="logo.webp" alt="Shields Buildings" width="560" height="136"></header>
-<section id="vista" aria-label="Your building, room by room"><div id="palco"><canvas role="img" aria-label="Long timber building in a field"></canvas><canvas id="antes" aria-hidden="true"></canvas><p class="falha" hidden>This browser can't show the 3D view. The plan and the order sheet still work.</p></div><h1></h1><div id="cols"></div></section>
-<div id="painel">
-<section class="g" aria-labelledby="t1"><h2 id="t1">Start from</h2><div id="modelos"></div></section>
-<section class="g" aria-labelledby="t2"><h2 id="t2">Add a room</h2><div id="mais"></div></section>
-<section class="g" aria-labelledby="t3"><div class="cab"><h2 id="t3">Depth</h2><output id="fd"></output></div><input type="range" id="fundo" min="2.4" max="7" step=".1" aria-label="Depth in metres"><div id="marcas" aria-hidden="true"></div></section>
-<section class="g" aria-labelledby="t4"><h2 id="t4">Boards</h2><div id="tabuas"></div></section>
-<section class="g" aria-labelledby="t5"><h2 id="t5">Roof</h2><div id="tetos"></div></section>
-<section class="g" aria-labelledby="t6"><h2 id="t6">Window and door frames</h2><div id="quadros"></div></section></div>
-<div id="pe"><div id="vistas" role="group" aria-label="View"><button type="button" data-v="fora">Outside</button><button type="button" data-v="noite">At dusk</button><button type="button" data-v="dentro">Step inside</button></div><p id="resumo"></p><a id="ir" href="#order">Send my building</a><p id="nota" role="status"></p></div></div>
+<section id="building" class="predio" tabindex="0" aria-label="Your building, room by room"><div class="tira">
+ <div id="palco"><canvas role="img" aria-label="Long timber building in a field"></canvas><p class="falha" hidden>This browser can't show the 3D view. The plan and the order sheet still work.</p><button type="button" id="sai" hidden>Back outside</button></div>
+ <h1></h1>
+ <div id="cols"></div>
+</div></section>
 <section class="noite"><canvas id="eve" role="img" aria-label="The same building at dusk with the lights on"></canvas></section>
-<section id="order" class="banca"><form id="envia" data-to="sales@shieldsbuildings.co.uk"><h2>Your building</h2><ul id="lista"></ul><label><span>Name</span><input name="nome" autocomplete="name" required></label><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label><label><span>Postcode</span><input name="cep" autocomplete="postal-code" required></label><label class="nt"><span>Notes</span><textarea name="obs" rows="2"></textarea></label><button class="bt">Send my building</button><p id="ok" role="status"></p><p class="lk"><label for="link">Link to this building</label><input id="link" readonly><button type="button" id="copia">Copy</button></p></form></section>
+<section class="am" aria-label="Boards and roof"><div id="amostras"></div></section>
+<section class="ajuste" aria-label="Rooms, depth and frames"><div id="mais"></div><div id="fundo"></div><div id="quadros"></div><p id="nota" role="status"></p></section>
+<section id="order" class="banca"><form id="envia" data-to="sales@shieldsbuildings.co.uk"><h2 class="so">Send my building</h2><label><span>Name</span><input name="nome" autocomplete="name" required></label><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label><label><span>Postcode</span><input name="cep" autocomplete="postal-code" required></label><button class="bt">Send my building</button><p id="ok" role="status"></p></form></section>
+<section class="resumo" aria-label="Your building"><ul id="lista"></ul><p class="lk"><label for="link">Link to this building</label><input id="link" readonly><button type="button" id="copia">Copy</button></p></section>
 </main>
-<footer><p>Shields Garden Buildings, de Bathe Farm, North Tawton, Devon EX20 2BE. <a href="mailto:sales@shieldsbuildings.co.uk">sales@shieldsbuildings.co.uk</a></p><p>This page is a proposal made by an independent developer, not the official Shields website. The 3D building follows the specifications they publish; sizes are a guide until they quote. Field photograph from Poly Haven. The workbench picture was generated.</p></footer>
+<footer><p>Shields Garden Buildings, de Bathe Farm, North Tawton, Devon EX20 2BE. <a href="mailto:sales@shieldsbuildings.co.uk">sales@shieldsbuildings.co.uk</a></p><p>This page is a proposal made by an independent developer, not the official Shields website. The 3D building follows the specifications they publish; sizes are a guide until they quote. The landscape, the small room photographs, the board and roof samples and the workbench were generated.</p></footer>
 <p id="fala" class="so" role="status"></p><script type="module" src="app.js"></script></body></html>
